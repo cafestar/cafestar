@@ -1,0 +1,29 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://cafe-star.ir/</loc>
+    <image:image>
+      <image:loc>https://cafe-star.ir/4D5A40A6-7BA6-4516-B062-9A582CC90CA3.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cafe-star.ir/IMG_4938.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cafe-star.ir/IMG_4941.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cafe-star.ir/IMG_4942.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cafe-star.ir/IMG_4947.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cafe-star.ir/IMG_4948.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cafe-star.ir/IMG_4949.png</image:loc>
+    </image:image>
+  </url>
+</urlset>
